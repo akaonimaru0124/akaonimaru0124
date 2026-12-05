@@ -1,4 +1,4 @@
-# Hi, I'm TETSUYA-KIKAWA
+# Hi, I'm 鬼殺三太夫 (akaonimaru0124)
 
 Independent builder based in Tokyo, Japan. I work a full-time operations job, and on the side I build my own AI-agent tooling — with Muse as my main AI partner.
 
